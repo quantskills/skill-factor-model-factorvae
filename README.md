@@ -129,3 +129,5 @@ python scripts/run_model.py predict \
 ## 许可证
 
 本项目采用 [GPL-3.0-only](LICENSE) 许可证。
+
+QuantSkills 发布维护者为 [abgyjaguo](https://github.com/abgyjaguo)。原作者与模型说明见 [SKILL.md](SKILL.md)。
